@@ -1,4 +1,4 @@
-<h1 align="center">¡Hola! Soy Santiago Orozco 👋</h1>
+<h1 align="center">¡Hola! Soy Santiago Orozco </h1>
 
 <p align="center">
   Estudiante de Ingeniería en Tecnologías de la Información — próximo a graduarme
