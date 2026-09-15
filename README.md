@@ -6,13 +6,13 @@
 
 ---
 
-### 🧭 Sobre mí
+### Sobre mí
 
-- 🎓 Estudiante de último año de **Ingeniería en Tecnologías de la Información** en la **Universidad Estatal Península de Santa Elena (UPSE)**, Ecuador.
-- 💼 Buscando mi primera oportunidad formal en tecnología — abierto a distintas áreas dentro del desarrollo y los datos, no solo a un perfil fijo.
-- 🧑‍🏫 Actualmente soy **capacitador en talleres de IA** para docentes de educación básica y bachillerato en la provincia de Santa Elena.
-- 🌎 Con experiencia de intercambio internacional: participé en la IV Feria y VI Fórum de Internacionalización en Brasil.
-- 📚 Aprendo construyendo proyectos completos de principio a fin — desde la base de datos hasta la interfaz.
+- Estudiante de último año de **Ingeniería en Tecnologías de la Información** en la **Universidad Estatal Península de Santa Elena (UPSE)**, Ecuador.
+- Buscando mi primera oportunidad formal en tecnología — abierto a distintas áreas dentro del desarrollo y los datos, no solo a un perfil fijo.
+- Actualmente soy **capacitador en talleres de IA** para docentes de educación básica y bachillerato en la provincia de Santa Elena.
+- Con experiencia de intercambio internacional: participé en la IV Feria y VI Fórum de Internacionalización en Brasil.
+- Aprendo construyendo proyectos completos de principio a fin — desde la base de datos hasta la interfaz.
 
 ---
 
