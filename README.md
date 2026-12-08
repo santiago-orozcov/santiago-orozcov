@@ -16,7 +16,7 @@
 
 ---
 
-### 🛠️ Stack técnico
+### Stack técnico
 
 **Frontend**
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
@@ -40,16 +40,17 @@
 
 ---
 
-### 🚀 Proyectos destacados
+### Proyectos destacados
 
 | Proyecto | Descripción | Stack |
 |---|---|---|
 | 🍔 [Tropical Burger App](https://github.com/santiago-orozcov/tropical-burger-frontend) | Sistema de pedidos para restaurante, con roles de cliente/admin, carrito con signals y facturación en PDF. | Ionic · Angular · Node · Supabase |
+| [Tropical Burger Land page](https://santiago-orozcov.github.io/TROPICAL-BURGER/). | ------ | ------   | 
 | 📚 [Matchbook](https://github.com/santiago-orozcov/matchbook-br) | Prueba de concepto de intercambio de libros con sistema de match entre usuarios. | HTML · CSS · JavaScript |
 
 ---
 
-### 📫 Contacto
+### Contacto
 
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:santiagoorozcov@outlook.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/santiago-orozcov)
