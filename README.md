@@ -45,7 +45,7 @@
 | Proyecto | Descripción | Stack |
 |---|---|---|
 | 🍔 [Tropical Burger App](https://github.com/santiago-orozcov/tropical-burger-frontend) | Sistema de pedidos para restaurante, con roles de cliente/admin, carrito con signals y facturación en PDF. | Ionic · Angular · Node · Supabase |
-| [Tropical Burger Land page](https://santiago-orozcov.github.io/TROPICAL-BURGER/). | ------ | ------   | 
+| 🍔 [Tropical Burger Landing page](https://santiago-orozcov.github.io/TROPICAL-BURGER/). | ------ | ------   | 
 | 📚 [Matchbook](https://github.com/santiago-orozcov/matchbook-br) | Prueba de concepto de intercambio de libros con sistema de match entre usuarios. | HTML · CSS · JavaScript |
 
 ---
